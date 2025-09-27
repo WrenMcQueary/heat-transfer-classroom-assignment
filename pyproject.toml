@@ -1,0 +1,9 @@
+[project]
+name = "heat-transfer-classroom-assignment"
+version = "0.1.0"
+description = "Heat transfer classroom assignment (WIP)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ht>=1.0.8",
+]
